@@ -1,5 +1,14 @@
 # hive-olympus-universe
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-olympus-universe.svg)](https://clojars.org/io.github.hive-agi/hive-olympus-universe)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-olympus-universe)](https://cljdoc.org/d/io.github.hive-agi/hive-olympus-universe/CURRENT)
+[![release](https://github.com/hive-agi/hive-olympus-universe/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-olympus-universe/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 Olympus on the universe canvas. A manifest-only
 [hive-olympus](https://github.com/hive-agi/hive-olympus) harness brick that posts the agent grid into
 hive-universe's conversation, one utterance per tab.
